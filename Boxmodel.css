@@ -1,0 +1,26 @@
+.Container{
+    border:2px solid purple; 
+}
+.child-1{
+    display:inline-block;
+    /* width:300px; */
+    border:2px solid purple;
+}
+.child-2{
+    display:inline-block;
+    /* width:300px; */
+    border:2px solid purple;
+}
+.child-3{
+    display:inline-block;
+    /* width:300px; */
+    border:2px solid purple;
+}
+.child-4{
+    display:inline-block;
+    /* width:300px; */
+    border:2px solid purple;
+}
+img{
+    width:100%;
+}
